@@ -1,0 +1,6 @@
+{
+  "name": "MapleShield Audit",
+  "description": "NIST Cybersecurity Framework 2.0 workbench, industrial vision AI stack analysis, Big-O Python reference, and toddler-friendly Canadian English explainer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
